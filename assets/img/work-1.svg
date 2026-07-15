@@ -1,0 +1,10 @@
+<svg width="400" height="280" viewBox="0 0 400 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Antes y despues de puerta</title>
+  <desc id="desc">Imagen de ejemplo de reparacion de puerta</desc>
+  <rect width="400" height="280" rx="20" fill="#F6E6D5" />
+  <rect x="70" y="40" width="110" height="200" rx="8" fill="#C96E4B" />
+  <rect x="220" y="40" width="110" height="200" rx="8" fill="#4E7A74" />
+  <circle cx="160" cy="140" r="5" fill="#FFECD9" />
+  <circle cx="310" cy="140" r="5" fill="#E1F6F0" />
+  <text x="24" y="30" font-size="20" font-family="Arial, sans-serif" fill="#1E2A2F">Reparacion</text>
+</svg>

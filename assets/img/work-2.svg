@@ -1,0 +1,10 @@
+<svg width="400" height="280" viewBox="0 0 400 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Instalacion de lampara</title>
+  <desc id="desc">Imagen de ejemplo de una instalacion electrica</desc>
+  <rect width="400" height="280" rx="20" fill="#E7F1EE" />
+  <rect x="40" y="170" width="320" height="70" rx="12" fill="#C9D7D2" />
+  <line x1="200" y1="40" x2="200" y2="105" stroke="#1E2A2F" stroke-width="6" />
+  <path d="M145 105h110l-20 45h-70z" fill="#E76F51" />
+  <circle cx="200" cy="130" r="10" fill="#FFD27A" />
+  <text x="24" y="30" font-size="20" font-family="Arial, sans-serif" fill="#1E2A2F">Instalacion</text>
+</svg>

@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NIVEL PRO | Handyman y Reparaciones</title>
+    <meta
+      name="description"
+      content="Servicios de handyman, mantenimiento y reparaciones para hogar y negocio. Cotiza en minutos con fotos de tu proyecto."
+    />
+    <meta name="theme-color" content="#e76f51" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Manrope:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+    <header class="site-header" aria-label="Encabezado principal">
+      <div class="container nav-wrap">
+        <a class="brand" href="#inicio" aria-label="NIVEL PRO inicio">NIVEL PRO</a>
+        <nav aria-label="Navegacion principal">
+          <ul class="nav-links">
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#proceso">Proceso</a></li>
+            <li><a href="#cotizacion">Cotizacion</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="hero" id="inicio" aria-label="Seccion principal">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Servicio confiable y rapido</p>
+            <h1>Arreglos bien hechos, desde la primera visita</h1>
+            <p>
+              En NIVEL PRO resolvemos pendientes de tu casa o negocio: pintura,
+              instalaciones, reparaciones y mejoras generales.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#cotizacion">Pedir cotizacion</a>
+              <a class="btn btn-secondary" href="#contacto">Ver contacto</a>
+            </div>
+          </div>
+          <figure class="hero-media reveal" aria-label="Trabajo de handyman">
+            <img
+              src="assets/img/hero.svg"
+              alt="Técnico de NIVEL PRO realizando una instalación en casa"
+              width="800"
+              height="560"
+              decoding="async"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="servicios" aria-labelledby="titulo-servicios">
+        <div class="container">
+          <h2 id="titulo-servicios">Servicios principales</h2>
+          <div class="cards">
+            <article class="card reveal">
+              <h3>Pintura y acabados</h3>
+              <p>Resanes, pintura interior y exterior, retoques y sellado.</p>
+            </article>
+            <article class="card reveal">
+              <h3>Instalaciones</h3>
+              <p>Lamparas, ventiladores, cortinas, muebles y accesorios.</p>
+            </article>
+            <article class="card reveal">
+              <h3>Reparaciones</h3>
+              <p>Puertas, plomeria ligera, ajustes y mantenimiento general.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="proceso" aria-labelledby="titulo-proceso">
+        <div class="container">
+          <h2 id="titulo-proceso">Como trabajamos</h2>
+          <ol class="steps">
+            <li class="reveal"><strong>1.</strong> Nos envias fotos y detalle del trabajo.</li>
+            <li class="reveal"><strong>2.</strong> Te damos estimado y tiempo de ejecucion.</li>
+            <li class="reveal"><strong>3.</strong> Confirmamos fecha y realizamos el servicio.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="cotizacion" aria-labelledby="titulo-cotizacion">
+        <div class="container form-wrap reveal">
+          <h2 id="titulo-cotizacion">Cotiza tu proyecto</h2>
+          <p class="muted">
+            Puedes adjuntar fotos para recibir una cotizacion mas precisa.
+          </p>
+
+          <form
+            id="quote-form"
+            class="quote-form"
+            action="https://formspree.io/f/PENDIENTE"
+            method="POST"
+            enctype="multipart/form-data"
+            novalidate
+          >
+            <input type="hidden" name="_subject" value="Nueva cotizacion NIVEL PRO" />
+
+            <div class="field">
+              <label for="nombre">Nombre completo</label>
+              <input id="nombre" name="nombre" type="text" autocomplete="name" required />
+            </div>
+
+            <div class="field-grid">
+              <div class="field">
+                <label for="correo">Correo electronico</label>
+                <input
+                  id="correo"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="telefono">Telefono</label>
+                <input
+                  id="telefono"
+                  name="telefono"
+                  type="tel"
+                  autocomplete="tel"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="servicio">Tipo de servicio</label>
+              <select id="servicio" name="servicio" required>
+                <option value="">Selecciona una opcion</option>
+                <option value="pintura">Pintura</option>
+                <option value="instalacion">Instalacion</option>
+                <option value="reparacion">Reparacion</option>
+                <option value="mantenimiento">Mantenimiento general</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="detalle">Describe tu proyecto</label>
+              <textarea id="detalle" name="mensaje" rows="5" required></textarea>
+            </div>
+
+            <div class="field">
+              <label for="fotos">Fotos del trabajo (opcional, maximo 3)</label>
+              <input
+                id="fotos"
+                name="adjuntos"
+                type="file"
+                accept="image/*"
+                multiple
+                aria-describedby="nota-fotos"
+              />
+              <small id="nota-fotos" class="muted"
+                >Sube JPG, PNG o WEBP. Recomendado: cada imagen menor a 2 MB.</small
+              >
+            </div>
+
+            <button class="btn btn-primary" type="submit">Enviar cotizacion</button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="titulo-galeria">
+        <div class="container">
+          <h2 id="titulo-galeria">Trabajos recientes</h2>
+          <div class="gallery">
+            <img
+              src="assets/img/work-1.svg"
+              alt="Reparacion de puerta y ajuste de bisagras"
+              width="400"
+              height="280"
+              loading="lazy"
+              decoding="async"
+            />
+            <img
+              src="assets/img/work-2.svg"
+              alt="Instalacion de lampara decorativa en sala"
+              width="400"
+              height="280"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="contacto" aria-labelledby="titulo-contacto">
+        <div class="container contact reveal">
+          <h2 id="titulo-contacto">Contacto</h2>
+          <p><strong>Horario:</strong> Lunes a sabado de 8:00 am a 6:00 pm</p>
+          <p>
+            <strong>WhatsApp:</strong>
+            <a href="https://wa.me/12142841273?text=Hola%20NIVEL%20PRO%2C%20quiero%20una%20cotizacion">
+              1 214 284 1273
+            </a>
+          </p>
+          <p><strong>Correo:</strong> contacto@nivelpro.com</p>
+        </div>
+      </section>
+    </main>
+
+    <a
+      class="whatsapp-btn"
+      href="https://wa.me/12142841273?text=Hola%20NIVEL%20PRO%2C%20quiero%20una%20cotizacion"
+      aria-label="Abrir chat directo por WhatsApp"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      WhatsApp
+    </a>
+  </body>
+</html>
