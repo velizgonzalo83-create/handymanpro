@@ -132,6 +132,7 @@
                   id="telefono"
                   name="telefono"
                   type="tel"
+                  inputmode="tel"
                   autocomplete="tel"
                   required
                 />
@@ -158,14 +159,14 @@
               <label for="fotos">Fotos del trabajo (opcional, maximo 3)</label>
               <input
                 id="fotos"
-                name="adjuntos"
+                name="adjuntos[]"
                 type="file"
                 accept="image/*"
                 multiple
                 aria-describedby="nota-fotos"
               />
               <small id="nota-fotos" class="muted"
-                >Sube JPG, PNG o WEBP. Recomendado: cada imagen menor a 2 MB.</small
+                >Sube JPG, PNG o WEBP. Maximo 3 fotos, hasta 5 MB por imagen.</small
               >
             </div>
 

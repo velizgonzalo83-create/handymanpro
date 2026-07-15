@@ -1,6 +1,8 @@
 const form = document.querySelector("#quote-form");
 const statusNode = document.querySelector("#form-status");
 const revealNodes = document.querySelectorAll(".reveal");
+const MAX_FILES = 3;
+const MAX_FILE_SIZE_BYTES = 5 * 1024 * 1024;
 
 if ("IntersectionObserver" in window) {
   const observer = new IntersectionObserver(
@@ -38,11 +40,23 @@ if (form && statusNode) {
     }
 
     const filesInput = form.querySelector("#fotos");
-    const files = filesInput && filesInput.files ? filesInput.files.length : 0;
+    const filesList = filesInput && filesInput.files ? Array.from(filesInput.files) : [];
 
-    if (files > 3) {
+    if (filesList.length > MAX_FILES) {
       statusNode.textContent = "Solo puedes enviar hasta 3 imagenes por cotizacion.";
       return;
+    }
+
+    const oversizedFile = filesList.find((file) => file.size > MAX_FILE_SIZE_BYTES);
+    if (oversizedFile) {
+      statusNode.textContent = "Cada imagen debe pesar como maximo 5 MB.";
+      return;
+    }
+
+    const submitButton = form.querySelector('button[type="submit"]');
+    if (submitButton) {
+      submitButton.disabled = true;
+      submitButton.textContent = "Enviando...";
     }
 
     statusNode.textContent = "Enviando cotizacion...";
@@ -65,6 +79,11 @@ if (form && statusNode) {
     } catch (error) {
       statusNode.textContent =
         "No se pudo enviar por ahora. Intenta otra vez en unos minutos.";
+    } finally {
+      if (submitButton) {
+        submitButton.disabled = false;
+        submitButton.textContent = "Enviar cotizacion";
+      }
     }
   });
 }

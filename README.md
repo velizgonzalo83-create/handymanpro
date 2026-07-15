@@ -15,6 +15,7 @@ Sitio base de handyman con formulario de cotizacion, soporte para envio de fotos
 2. Crea un formulario nuevo.
 3. Copia tu endpoint (ejemplo: `https://formspree.io/f/abcde123`).
 4. Reemplaza `https://formspree.io/f/PENDIENTE` en `index.html`.
+5. Haz una prueba real enviando el formulario desde tu sitio.
 
 ## 2) Probar localmente
 
@@ -36,4 +37,17 @@ Solo abre `index.html` en tu navegador.
 - Objetivo por imagen: 200 KB a 700 KB para trabajos normales.
 - Resolucion recomendada para galeria: 1600 px lado largo maximo.
 - Nombres de archivo sin espacios, por ejemplo: `cocina-reparacion-01.webp`.
+
+### Script rapido para optimizar por lote
+
+1. Instala ImageMagick.
+2. Copia tus fotos originales en `assets/raw/`.
+3. Ejecuta este comando en PowerShell:
+
+```powershell
+Set-Location "c:\Users\william\handyman"
+powershell -ExecutionPolicy Bypass -File .\tools\optimize-images.ps1
+```
+
+4. El script genera versiones optimizadas en `assets/img/` en formato WEBP.
 
