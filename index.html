@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>NIVEL PRO | Handyman y Reparaciones</title>
+    <title>Handyman Pro</title>
     <meta
       name="description"
-      content="Servicios de handyman, mantenimiento y reparaciones para hogar y negocio. Cotiza en minutos con fotos de tu proyecto."
+      content="Handyman multiuso para tu casa u oficina — cotización con fotos en minutos."
     />
     <meta name="theme-color" content="#e76f51" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -23,8 +23,19 @@
 
     <header class="site-header" aria-label="Encabezado principal">
       <div class="container nav-wrap">
-        <a class="brand" href="#inicio" aria-label="NIVEL PRO inicio">NIVEL PRO</a>
-        <nav aria-label="Navegacion principal">
+        <a class="brand" href="#inicio" aria-label="Handyman Pro inicio">Handyman Pro</a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="main-nav"
+          aria-label="Abrir menu de navegacion"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <nav id="main-nav" class="main-nav" aria-label="Navegacion principal">
           <ul class="nav-links">
             <li><a href="#servicios">Servicios</a></li>
             <li><a href="#proceso">Proceso</a></li>
@@ -39,25 +50,28 @@
       <section class="hero" id="inicio" aria-label="Seccion principal">
         <div class="container hero-grid">
           <div class="hero-copy reveal">
-            <p class="eyebrow">Servicio confiable y rapido</p>
-            <h1>Arreglos bien hechos, desde la primera visita</h1>
+            <p class="eyebrow">Soluciones reales para espacios reales</p>
+            <h1>Se hace una vez. Se hace bien.</h1>
             <p>
-              En NIVEL PRO resolvemos pendientes de tu casa o negocio: pintura,
-              instalaciones, reparaciones y mejoras generales.
+              Handyman multiuso para tu casa u oficina — cotización con fotos en
+              minutos.
             </p>
             <div class="hero-actions">
               <a class="btn btn-primary" href="#cotizacion">Pedir cotizacion</a>
               <a class="btn btn-secondary" href="#contacto">Ver contacto</a>
             </div>
           </div>
-          <figure class="hero-media reveal" aria-label="Trabajo de handyman">
-            <img
-              src="assets/img/hero.svg"
-              alt="Técnico de NIVEL PRO realizando una instalación en casa"
-              width="800"
-              height="560"
-              decoding="async"
-            />
+          <figure class="hero-media reveal" aria-label="Visual premium de Handyman Pro">
+            <div class="hero-visual" aria-hidden="true">
+              <div class="orb orb-back"></div>
+              <div class="orb orb-front"></div>
+              <div class="glass-panel panel-top"></div>
+              <div class="glass-panel panel-main"></div>
+              <div class="light-streak"></div>
+              <div class="particle p1"></div>
+              <div class="particle p2"></div>
+              <div class="particle p3"></div>
+            </div>
           </figure>
         </div>
       </section>
@@ -108,7 +122,7 @@
             enctype="multipart/form-data"
             novalidate
           >
-            <input type="hidden" name="_subject" value="Nueva cotizacion NIVEL PRO" />
+            <input type="hidden" name="_subject" value="Nueva cotizacion Handyman Pro" />
 
             <div class="field">
               <label for="nombre">Nombre completo</label>
@@ -203,21 +217,43 @@
       <section class="section section-alt" id="contacto" aria-labelledby="titulo-contacto">
         <div class="container contact reveal">
           <h2 id="titulo-contacto">Contacto</h2>
-          <p><strong>Horario:</strong> Lunes a sabado de 8:00 am a 6:00 pm</p>
-          <p>
-            <strong>WhatsApp:</strong>
-            <a href="https://wa.me/12142841273?text=Hola%20NIVEL%20PRO%2C%20quiero%20una%20cotizacion">
-              1 214 284 1273
-            </a>
-          </p>
-          <p><strong>Correo:</strong> contacto@nivelpro.com</p>
+          <div class="contact-layout">
+            <div class="contact-info">
+              <p><strong>Horario:</strong> Lunes a sabado de 8:00 am a 6:00 pm</p>
+              <p>
+                <strong>WhatsApp:</strong>
+                <a href="https://wa.me/12142841273?text=Hola%20Handyman%20Pro%2C%20quiero%20una%20cotizacion">
+                  1 214 284 1273
+                </a>
+              </p>
+              <p><strong>Correo:</strong> contacto@handymanpro.com</p>
+            </div>
+            <figure class="contact-mascot-card">
+              <img
+                class="contact-mascot"
+                src="assets/img/handymanpro-mascot.webp"
+                alt="Handyman Pro mascot holding a power drill"
+                width="360"
+                height="360"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+          </div>
         </div>
       </section>
     </main>
 
+    <footer class="site-footer" aria-label="Pie de pagina">
+      <div class="container footer-wrap">
+        <p class="footer-brand">Handyman Pro</p>
+        <p class="footer-copy">Servicio profesional de mantenimiento y reparaciones.</p>
+      </div>
+    </footer>
+
     <a
       class="whatsapp-btn"
-      href="https://wa.me/12142841273?text=Hola%20NIVEL%20PRO%2C%20quiero%20una%20cotizacion"
+      href="https://wa.me/12142841273?text=Hola%20Handyman%20Pro%2C%20quiero%20una%20cotizacion"
       aria-label="Abrir chat directo por WhatsApp"
       target="_blank"
       rel="noopener noreferrer"

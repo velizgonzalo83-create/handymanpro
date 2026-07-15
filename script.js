@@ -1,8 +1,39 @@
 const form = document.querySelector("#quote-form");
 const statusNode = document.querySelector("#form-status");
 const revealNodes = document.querySelectorAll(".reveal");
+const navToggle = document.querySelector(".nav-toggle");
+const mainNav = document.querySelector(".main-nav");
 const MAX_FILES = 3;
 const MAX_FILE_SIZE_BYTES = 5 * 1024 * 1024;
+
+if (navToggle && mainNav) {
+  const closeMenu = () => {
+    mainNav.classList.remove("is-open");
+    navToggle.classList.remove("is-open");
+    navToggle.setAttribute("aria-expanded", "false");
+    navToggle.setAttribute("aria-label", "Abrir menu de navegacion");
+  };
+
+  navToggle.addEventListener("click", () => {
+    const isOpen = mainNav.classList.toggle("is-open");
+    navToggle.classList.toggle("is-open", isOpen);
+    navToggle.setAttribute("aria-expanded", String(isOpen));
+    navToggle.setAttribute(
+      "aria-label",
+      isOpen ? "Cerrar menu de navegacion" : "Abrir menu de navegacion"
+    );
+  });
+
+  mainNav.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", closeMenu);
+  });
+
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 700) {
+      closeMenu();
+    }
+  });
+}
 
 if ("IntersectionObserver" in window) {
   const observer = new IntersectionObserver(

@@ -25,3 +25,6 @@ dist/
 build/
 coverage/
 .tmp/
+
+# Local originals (keep optimized assets in repo)
+assets/img/handymanpro-mascoot.png.png
