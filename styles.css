@@ -499,8 +499,8 @@ textarea::placeholder {
   position: absolute;
   left: 50%;
   top: 50%;
-  width: 62px;
-  height: 62px;
+  width: 160px;
+  height: 160px;
   stroke: #fffaf7;
   stroke-width: 5.4;
   stroke-linejoin: round;
@@ -745,8 +745,8 @@ textarea::placeholder {
   }
 
   .rotator-icon {
-    width: 54px;
-    height: 54px;
+    width: 130px;
+    height: 130px;
   }
 }
 
@@ -811,8 +811,8 @@ textarea::placeholder {
   }
 
   .rotator-icon {
-    width: 44px;
-    height: 44px;
+    width: 108px;
+    height: 108px;
   }
 
   .contact-layout {
