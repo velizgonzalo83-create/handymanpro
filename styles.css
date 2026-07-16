@@ -495,32 +495,32 @@ textarea::placeholder {
   place-items: center;
 }
 
-.rotator-plate {
-  position: absolute;
-  inset: 0;
-  border-radius: 14px;
-  border: 1px solid rgba(251, 113, 133, 0.4);
-  background: linear-gradient(180deg, #5c616b, #30343a);
-  box-shadow:
-    inset 0 0 0 1px rgba(255, 255, 255, 0.03),
-    0 8px 20px rgba(0, 0, 0, 0.26);
-  backdrop-filter: blur(4px);
-}
-
 .rotator-icon {
   position: absolute;
   left: 50%;
   top: 50%;
   width: 62px;
   height: 62px;
-  stroke: #fffaf0;
-  stroke-width: 2.8;
+  stroke: #fffaf7;
+  stroke-width: 5.4;
   stroke-linejoin: round;
   stroke-linecap: round;
-  filter: drop-shadow(0 0 8px rgba(255, 250, 240, 0.25));
+  fill: rgba(255, 250, 247, 0.68);
+  filter:
+    drop-shadow(0 0 10px rgba(255, 87, 121, 0.76))
+    drop-shadow(0 0 28px rgba(225, 29, 72, 0.58));
   opacity: 0;
   transform: translate(-50%, -50%) scale(0.95);
   animation: iconCrossfade 21.6s ease-in-out infinite;
+}
+
+.rotator-icon .fill-strong {
+  fill: rgba(255, 250, 247, 0.84);
+}
+
+.rotator-icon .cut {
+  fill: rgba(15, 11, 12, 0.74);
+  stroke: none;
 }
 
 .rotator-icon.i1 {
